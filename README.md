@@ -69,6 +69,6 @@ Gemalto biometrijske lične karte (2014 → danas, sva 4 poznata ATR-a). Stare A
 
 ## Licenca
 
-[MIT + Commons Clause](LICENSE): koristi, menjaj i deli slobodno, i u komercijalne svrhe. Jedino što nije dozvoljeno je prodaja eKarte ili proizvoda čija vrednost dolazi od nje.
+[MIT](LICENSE): koristi, menjaj i deli slobodno, i u komercijalne svrhe. Jedini uslov je da napomena o autorskim pravima i tekst licence ostanu uz kod.
 
 Tuđi kod i materijali: [NOTICE.md](NOTICE.md). eKarta nije proizvod MUP-a ni Vlade Republike Srbije.
