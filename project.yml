@@ -1,0 +1,122 @@
+name: eKarta
+options:
+  bundleIdPrefix: rs.ekarta
+  deploymentTarget:
+    macOS: "13.0"
+  createIntermediateGroups: true
+  fileTypes:
+    icon:   # Icon Composer paket je za Xcode jedan fajl, ne fascikla sa slikama
+      file: true
+      buildPhase: resources
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    MARKETING_VERSION: "1.0.10"
+    CURRENT_PROJECT_VERSION: $(MARKETING_VERSION)   # Sparkle poredi CFBundleVersion: ista vrednost
+    # Sparkle feed (Cloudflare R2). Release skripta ga postavlja i proverava u gotovom buildu.
+    EKARTA_FEED_URL: ${EKARTA_FEED_URL}
+    DEVELOPMENT_TEAM: ${EKARTA_TEAM_ID}
+    CODE_SIGN_STYLE: Automatic
+    ENABLE_HARDENED_RUNTIME: YES
+    ARCHS: "$(ARCHS_STANDARD)"   # universal: arm64 + x86_64
+packages:
+  Sparkle:
+    url: https://github.com/sparkle-project/Sparkle
+    exactVersion: 2.10.1   # isto kao scripts/fetch-sparkle.sh
+
+targets:
+  eKarta:
+    type: application
+    platform: macOS
+    sources:
+      - App
+      - Shared
+      - path: Resources
+        optional: true
+        buildPhase: resources
+    info:
+      path: App/Info.plist
+      properties:
+        CFBundleDisplayName: eKarta
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        LSApplicationCategoryType: public.app-category.utilities
+        LSUIElement: true   # samo ikonica u traci menija, bez Dock-a
+        NSHumanReadableCopyright: "Komunikacija sa karticom: srb-id-pkcs11 (Unlicense), Nikola Ubavić"
+        # Sparkle: sandbox app bez mreže, pa preuzimanje i instalaciju rade Sparkle XPC servisi.
+        SUFeedURL: $(EKARTA_FEED_URL)
+        SUPublicEDKey: /WDB7CrJeUUdcJlt6UqfnG398DxolKRBwBoOixyom1g=   # sparkle-public-ed-key.txt; privatni ključ: Keychain, nalog ekarta
+        SUEnableInstallerLauncherService: true
+        SUEnableDownloaderService: true
+        SUEnableAutomaticChecks: true
+        SUScheduledCheckInterval: 21600   # 6 h
+    entitlements:
+      path: App/eKarta.entitlements
+      properties:
+        com.apple.security.app-sandbox: true
+        com.apple.security.smartcard: true
+        com.apple.security.network.server: true   # SmartBox za ePoreze (App/SmartBox), samo loopback
+        com.apple.security.files.user-selected.read-write: true   # "Sačuvaj PDF…"
+        com.apple.security.temporary-exception.mach-lookup.global-name:
+          - $(PRODUCT_BUNDLE_IDENTIFIER)-spks
+          - $(PRODUCT_BUNDLE_IDENTIFIER)-spki
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: ${EKARTA_BUNDLE_ID}
+        # Ikonica: Resources/ekarta.icon (Icon Composer). Xcode iz nje pravi i .icns za starije macOS-e.
+        ASSETCATALOG_COMPILER_APPICON_NAME: ekarta
+    dependencies:
+      - package: Sparkle
+      - target: eKartaToken
+        embed: true
+        codeSign: true
+  eKartaToken:
+    type: app-extension
+    platform: macOS
+    sources:
+      - Token
+      - Shared
+    info:
+      path: Token/Info.plist
+      properties:
+        CFBundleDisplayName: eKarta lična karta
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        NSExtension:
+          NSExtensionPointIdentifier: com.apple.ctk-tokens
+          NSExtensionAttributes:
+            com.apple.ctk.class-id: $(PRODUCT_BUNDLE_IDENTIFIER)
+            com.apple.ctk.driver-class: $(PRODUCT_MODULE_NAME).TokenDriver
+            com.apple.ctk.token-type: smartcard
+    entitlements:
+      path: Token/eKartaToken.entitlements
+      properties:
+        com.apple.security.app-sandbox: true
+        com.apple.security.smartcard: true
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: ${EKARTA_BUNDLE_ID}.token
+  eKartaTests:
+    type: bundle.unit-test
+    platform: macOS
+    sources:
+      - Tests
+      - Shared
+      - Token/PINAuthOperation.swift
+      - App/CardReadPolicy.swift
+      - App/CardSelfTest.swift
+      - App/MUPCertificates.swift
+      - App/SmartBox
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: YES
+        PRODUCT_BUNDLE_IDENTIFIER: ${EKARTA_BUNDLE_ID}.tests
+
+schemes:
+  eKartaTests:
+    build:
+      targets:
+        eKartaTests: [test]
+    test:
+      targets:
+        - eKartaTests

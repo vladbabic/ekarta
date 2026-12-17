@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>eKarta</title>
+    <language>sr</language>
+    <item>
+      <title>eKarta 1.0.10</title>
+      <pubDate>Thu, 10 Dec 2026 13:37:28 GMT</pubDate>
+      <sparkle:version>1.0.10</sparkle:version>
+      <sparkle:shortVersionString>1.0.10</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Kraći tekst kad odustaneš od PIN-a.</p><ul><li>Posle Escape u prozoru za PIN red PIN kaže samo „Provera prekinuta · PIN nije unet.“</li></ul>]]></description>
+      <enclosure url="https://pub-be0b55b9e6cd4d4fb4eae595e19438dd.r2.dev/ekarta/macos/releases/v1.0.10/eKarta-1.0.10.dmg" type="application/octet-stream" sparkle:edSignature="sMH3Yo/8TjEl6lY2q7KoaO/pybUS701UZp/ervhT4E8JEhgD3tk6E3gjxc+F5ghmuZhz/5ll6JsIX1yzfbkBBw==" length="23408761"/>
+    </item>
+    <item>
+      <title>eKarta 1.0.9</title>
+      <pubDate>Thu, 10 Dec 2026 10:23:35 GMT</pubDate>
+      <sparkle:version>1.0.9</sparkle:version>
+      <sparkle:shortVersionString>1.0.9</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Mirnija poruka kad odustaneš od PIN-a.</p><ul><li>Ako pritisneš Escape u prozoru za PIN, red PIN sada kaže „Provera prekinuta · PIN nije unet. Ništa nije potrošeno.“ i posle par sekundi se vraća u mirno stanje. Ranije je stajala crvena greška sa tehničkim kodom.</li></ul>]]></description>
+      <enclosure url="https://pub-be0b55b9e6cd4d4fb4eae595e19438dd.r2.dev/ekarta/macos/releases/v1.0.9/eKarta-1.0.9.dmg" type="application/octet-stream" sparkle:edSignature="OG2G1Ose1SbZ1uUNynDfGL67MfUljAPyO+LYelvPb+2xgttM5D12LUtbDd4xmbrtbZ3fPKQXnlmJwEAU2AqWAQ==" length="23408789"/>
+    </item>
+    <item>
+      <title>eKarta 1.0.8</title>
+      <pubDate>Thu, 10 Dec 2026 10:03:50 GMT</pubDate>
+      <sparkle:version>1.0.8</sparkle:version>
+      <sparkle:shortVersionString>1.0.8</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Kartica ostaje povezana posle ažuriranja.</p><ul><li>Ako je kartica u čitaču dok se eKarta ažurira (ili dok je macOS restartuje u pozadini), veza sa karticom se sada sama vraća. Ranije je panel pisao „Kartica je spremna“, a prijava i provera PIN-a nisu radile dok se kartica ne izvadi i ponovo ubaci.</li></ul>]]></description>
+      <enclosure url="https://pub-be0b55b9e6cd4d4fb4eae595e19438dd.r2.dev/ekarta/macos/releases/v1.0.8/eKarta-1.0.8.dmg" type="application/octet-stream" sparkle:edSignature="GVDZvUcmDuapcPTJfi+EsG5+/Do8t2MgWgwu4SQ5IbUY8zLD7pWiiq75c9+dXBc93bM7BcRxCf2ubeWfoWl1Aw==" length="23406511"/>
+    </item>
+    <item>
+      <title>eKarta 1.0.7</title>
+      <pubDate>Thu, 10 Dec 2026 09:10:24 GMT</pubDate>
+      <sparkle:version>1.0.7</sparkle:version>
+      <sparkle:shortVersionString>1.0.7</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Ispravke posle 1.0.6.</p><ul><li>Podešavanja se ponovo otvaraju iz menija sa zupčanikom.</li><li>Na poleđini kartice dugme za okretanje stoji u donjem desnom uglu i ne prekriva adresu.</li></ul>]]></description>
+      <enclosure url="https://pub-be0b55b9e6cd4d4fb4eae595e19438dd.r2.dev/ekarta/macos/releases/v1.0.7/eKarta-1.0.7.dmg" type="application/octet-stream" sparkle:edSignature="ZLo8TF6Nv7YoxDvY51i14dwQ6nn0BUQWle1el+kxGsCEwlI6gC2EU2J3b0gn3LVIlbXy/4xtRelNwPw491k1Bw==" length="23403688"/>
+    </item>
+    <item>
+      <title>eKarta 1.0.6</title>
+      <pubDate>Thu, 10 Dec 2026 08:42:17 GMT</pubDate>
+      <sparkle:version>1.0.6</sparkle:version>
+      <sparkle:shortVersionString>1.0.6</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Doterani panel i prava podešavanja.</p><ul><li>Skenirana lična karta (PDF) i okretanje kartice su dugmad na samoj kartici: pojave se kad pređeš mišem preko nje.</li><li>Uglovi kartice prate uglove panela.</li><li>Uputstvo za ePoreze („Kvalifikovani sertifikat · SmartBox“) je u oblačiću na dugmetu ePorezi.</li><li>Provera PIN-a je i dalje jedan klik; promena PIN-a je u meniju ⋯ pored nje.</li><li>Na dnu panela su ponovo potpis autora i zahvalnica Nikoli Ubaviću.</li><li>Podešavanja: pokretanje pri prijavi na Mac, automatska ažuriranja, preostali pokušaji PIN-a i PKCS#11 modul za Adobe Acrobat i APR.</li></ul>]]></description>
+      <enclosure url="https://pub-be0b55b9e6cd4d4fb4eae595e19438dd.r2.dev/ekarta/macos/releases/v1.0.6/eKarta-1.0.6.dmg" type="application/octet-stream" sparkle:edSignature="Y4MUVb9SjR9axkpn5paUtjVquG43fDuPbrqSUuvxOO1hr88pKDAEv8vs+RaTbdEmV84jzpCzN63CWIqJ9VbnCg==" length="23398089"/>
+    </item>
+    <item>
+      <title>eKarta 1.0.5</title>
+      <pubDate>Thu, 10 Dec 2026 08:26:03 GMT</pubDate>
+      <sparkle:version>1.0.5</sparkle:version>
+      <sparkle:shortVersionString>1.0.5</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Pregledniji panel.</p><ul><li>Panel je za četvrtinu niži. Kad kartica radi, piše samo „Kartica je spremna“.</li><li>eUprava, eID i ePorezi su u jednom redu.</li><li>PIN je jedan red: provera PIN-a i promena PIN-a su na istom mestu. Kad ostane jedan pokušaj, panel jasno upozorava pre nego što kartica bude blokirana.</li><li>Sertifikati pokazuju samo da li važe. Datum isteka se javlja tek kad je blizu.</li></ul>]]></description>
+      <enclosure url="https://pub-be0b55b9e6cd4d4fb4eae595e19438dd.r2.dev/ekarta/macos/releases/v1.0.5/eKarta-1.0.5.dmg" type="application/octet-stream" sparkle:edSignature="B7m9o7Yx5W86K9ZR9855p+mz7LXTy6f7p1+sO6yUStudLqDQIpOrKSYTS2nUvwPSQmGo54S0GVbPlBY+X1dGDw==" length="23356781"/>
+    </item>
+    <item>
+      <title>eKarta 1.0.4</title>
+      <pubDate>Wed, 09 Dec 2026 22:42:19 GMT</pubDate>
+      <sparkle:version>1.0.4</sparkle:version>
+      <sparkle:shortVersionString>1.0.4</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Prijava na ePoreze ličnom kartom.</p><ul><li>ePorezi karticu primaju samo preko dugmeta „Kvalifikovani sertifikat · SmartBox“. eKarta sada sama radi posao aplikacije SmartBox, pa SmartBox ne treba instalirati.</li><li>PIN se unosi na stranici ePorezi. eKarta prima vezu samo sa stranice ePorezi, pa drugi sajtovi ne mogu da šalju PIN kartici.</li><li>U panelu piše koje dugme na ePorezima treba izabrati.</li></ul>]]></description>
+      <enclosure url="https://pub-be0b55b9e6cd4d4fb4eae595e19438dd.r2.dev/ekarta/macos/releases/v1.0.4/eKarta-1.0.4.dmg" type="application/octet-stream" sparkle:edSignature="Wbx48fVWca7Wxv2cCIewLCRijaVCQJRS0SyyNY0gvJ1tBB/bICLnL1PmOg8krmcE/3HwWApkkd2u3pzjAYg5Dg==" length="23335979"/>
+    </item>
+    <item>
+      <title>eKarta 1.0.3</title>
+      <pubDate>Wed, 09 Dec 2026 21:49:41 GMT</pubDate>
+      <sparkle:version>1.0.3</sparkle:version>
+      <sparkle:shortVersionString>1.0.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Sigurniji unos PIN-a.</p><ul><li>Kad je PIN blokiran ili kartica javi grešku koja nije do PIN-a, macOS više ne traži PIN u krug.</li><li>macOS sada dobija broj preostalih pokušaja i prestaje da pita kad ih više nema.</li><li>Posle unosa PIN-a kartica ne ostaje otključana za druge programe: kad je preuzme drugi program, PIN se traži ponovo.</li><li>Uneti PIN se briše iz memorije odmah posle provere.</li><li>Nova ikonica aplikacije.</li></ul>]]></description>
+      <enclosure url="https://pub-be0b55b9e6cd4d4fb4eae595e19438dd.r2.dev/ekarta/macos/releases/v1.0.3/eKarta-1.0.3.dmg" type="application/octet-stream" sparkle:edSignature="kV0wdwNksmoO3cbao4w9kileOuuSEDTPDcY1JrFfaZKmgjW6k7e5BiZjFgYBDfIeNYvggYPKOGxumF2/abgYAw==" length="23120969"/>
+    </item>
+    <item>
+      <title>eKarta 1.0.2</title>
+      <pubDate>Wed, 09 Dec 2026 20:57:48 GMT</pubDate>
+      <sparkle:version>1.0.2</sparkle:version>
+      <sparkle:shortVersionString>1.0.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Ispravljen unos PIN-a.</p><ul><li>Tačan PIN više nije odbijen pri prijavi na eUpravu, eID i ePoreze, ni u proveri „Proveri PIN“.</li><li>Promena PIN-a iz aplikacije sada radi.</li><li>Važno: starije verzije su pri svakom unosu PIN-a trošile jedan od 3 pokušaja na kartici. Posle više pokušaja u staroj verziji kartici je možda ostao samo jedan, zato PIN unesi pažljivo. Posle 3 pogrešna unosa kartica se blokira, a deblokada se radi u policijskoj upravi.</li><li>U panelu je dodat potpis autora.</li></ul>]]></description>
+      <enclosure url="https://pub-be0b55b9e6cd4d4fb4eae595e19438dd.r2.dev/ekarta/macos/releases/v1.0.2/eKarta-1.0.2.dmg" type="application/octet-stream" sparkle:edSignature="/gxWVzGCtMaNz5n/5NXgmEtO/BMY4XOExMjPngrd4HCjCYNiA/A0EFujkSzS3aEr3jDbiZHIaK9XtP+TUSYYDg==" length="17694487"/>
+    </item>
+    <item>
+      <title>eKarta 1.0.0</title>
+      <pubDate>Tue, 08 Dec 2026 19:17:46 GMT</pubDate>
+      <sparkle:version>1.0.0</sparkle:version>
+      <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Prvo izdanje eKarte.</p><ul><li>Prijava ličnom kartom na eUpravu, eID i ePoreze u Safariju, Chrome-u, Edge-u i Firefoxu, bez drajvera i podešavanja.</li><li>Ilustracija kartice sa fotografijom; klik je okreće i pokazuje adresu i lične podatke sa čipa.</li><li>Provera i promena PIN-a.</li><li>Automatska instalacija MUP sertifikata.</li><li>Automatska ažuriranja.</li></ul>]]></description>
+      <enclosure url="https://pub-be0b55b9e6cd4d4fb4eae595e19438dd.r2.dev/ekarta/macos/releases/v1.0.0/eKarta-1.0.0.dmg" type="application/octet-stream" sparkle:edSignature="tVD3RCtbG7qINJPXTIZXjPHIv8U5NLWsyjf9ppvckSFj7f62RDcLzL/5E4nOXqW8RXyVn60uthRyufpsNFU+CA==" length="2071445"/>
+    </item>
+  </channel>
+</rss>

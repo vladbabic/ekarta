@@ -1,0 +1,1078 @@
+[
+ {
+  "id": "ada",
+  "nameLatin": "Ada",
+  "nameCyrillic": "АДА",
+  "aliases": []
+ },
+ {
+  "id": "aleksandrovac",
+  "nameLatin": "Aleksandrovac",
+  "nameCyrillic": "АЛЕКСАНДРОВАЦ",
+  "aliases": []
+ },
+ {
+  "id": "aleksinac",
+  "nameLatin": "Aleksinac",
+  "nameCyrillic": "АЛЕКСИНАЦ",
+  "aliases": []
+ },
+ {
+  "id": "alibunar",
+  "nameLatin": "Alibunar",
+  "nameCyrillic": "АЛИБУНАР",
+  "aliases": []
+ },
+ {
+  "id": "apatin",
+  "nameLatin": "Apatin",
+  "nameCyrillic": "АПАТИН",
+  "aliases": []
+ },
+ {
+  "id": "arandjelovac",
+  "nameLatin": "Aranđelovac",
+  "nameCyrillic": "АРАНЂЕЛОВАЦ",
+  "aliases": []
+ },
+ {
+  "id": "arilje",
+  "nameLatin": "Arilje",
+  "nameCyrillic": "АРИЉЕ",
+  "aliases": []
+ },
+ {
+  "id": "babusnica",
+  "nameLatin": "Babušnica",
+  "nameCyrillic": "БАБУШНИЦА",
+  "aliases": []
+ },
+ {
+  "id": "bac",
+  "nameLatin": "Bač",
+  "nameCyrillic": "БАЧ",
+  "aliases": []
+ },
+ {
+  "id": "backa-palanka",
+  "nameLatin": "Bačka Palanka",
+  "nameCyrillic": "БАЧКА ПАЛАНКА",
+  "aliases": []
+ },
+ {
+  "id": "backa-topola",
+  "nameLatin": "Bačka Topola",
+  "nameCyrillic": "БАЧКА ТОПОЛА",
+  "aliases": []
+ },
+ {
+  "id": "backi-petrovac",
+  "nameLatin": "Bački Petrovac",
+  "nameCyrillic": "БАЧКИ ПЕТРОВАЦ",
+  "aliases": []
+ },
+ {
+  "id": "bajina-basta",
+  "nameLatin": "Bajina Bašta",
+  "nameCyrillic": "БАЈИНА БАШТА",
+  "aliases": []
+ },
+ {
+  "id": "batocina",
+  "nameLatin": "Batočina",
+  "nameCyrillic": "БАТОЧИНА",
+  "aliases": []
+ },
+ {
+  "id": "becej",
+  "nameLatin": "Bečej",
+  "nameCyrillic": "БЕЧЕЈ",
+  "aliases": []
+ },
+ {
+  "id": "bela-crkva",
+  "nameLatin": "Bela Crkva",
+  "nameCyrillic": "БЕЛА ЦРКВА",
+  "aliases": []
+ },
+ {
+  "id": "bela-palanka",
+  "nameLatin": "Bela Palanka",
+  "nameCyrillic": "БЕЛА ПАЛАНКА",
+  "aliases": []
+ },
+ {
+  "id": "beocin",
+  "nameLatin": "Beočin",
+  "nameCyrillic": "БЕОЧИН",
+  "aliases": []
+ },
+ {
+  "id": "beograd",
+  "nameLatin": "Beograd",
+  "nameCyrillic": "БЕОГРАД",
+  "aliases": [
+   "Barajevo",
+   "Čukarica",
+   "Grocka",
+   "Lazarevac",
+   "Mladenovac",
+   "Novi Beograd",
+   "Obrenovac",
+   "Palilula",
+   "Rakovica",
+   "Savski venac",
+   "Sopot",
+   "Stari grad",
+   "Surčin",
+   "Voždovac",
+   "Vračar",
+   "Zemun",
+   "Zvezdara"
+  ]
+ },
+ {
+  "id": "blace",
+  "nameLatin": "Blace",
+  "nameCyrillic": "БЛАЦЕ",
+  "aliases": []
+ },
+ {
+  "id": "bogatic",
+  "nameLatin": "Bogatić",
+  "nameCyrillic": "БОГАТИЋ",
+  "aliases": []
+ },
+ {
+  "id": "bojnik",
+  "nameLatin": "Bojnik",
+  "nameCyrillic": "БОЈНИК",
+  "aliases": []
+ },
+ {
+  "id": "boljevac",
+  "nameLatin": "Boljevac",
+  "nameCyrillic": "БОЉЕВАЦ",
+  "aliases": []
+ },
+ {
+  "id": "bor",
+  "nameLatin": "Bor",
+  "nameCyrillic": "БОР",
+  "aliases": []
+ },
+ {
+  "id": "bosilegrad",
+  "nameLatin": "Bosilegrad",
+  "nameCyrillic": "БОСИЛЕГРАД",
+  "aliases": []
+ },
+ {
+  "id": "brus",
+  "nameLatin": "Brus",
+  "nameCyrillic": "БРУС",
+  "aliases": []
+ },
+ {
+  "id": "bujanovac",
+  "nameLatin": "Bujanovac",
+  "nameCyrillic": "БУЈАНОВАЦ",
+  "aliases": []
+ },
+ {
+  "id": "cacak",
+  "nameLatin": "Čačak",
+  "nameCyrillic": "ЧАЧАК",
+  "aliases": []
+ },
+ {
+  "id": "cajetina",
+  "nameLatin": "Čajetina",
+  "nameCyrillic": "ЧАЈЕТИНА",
+  "aliases": []
+ },
+ {
+  "id": "cicevac",
+  "nameLatin": "Ćićevac",
+  "nameCyrillic": "ЋИЋЕВАЦ",
+  "aliases": []
+ },
+ {
+  "id": "coka",
+  "nameLatin": "Čoka",
+  "nameCyrillic": "ЧОКА",
+  "aliases": []
+ },
+ {
+  "id": "crna-trava",
+  "nameLatin": "Crna Trava",
+  "nameCyrillic": "ЦРНА ТРАВА",
+  "aliases": []
+ },
+ {
+  "id": "cuprija",
+  "nameLatin": "Ćuprija",
+  "nameCyrillic": "ЋУПРИЈА",
+  "aliases": []
+ },
+ {
+  "id": "decani",
+  "nameLatin": "Dečani",
+  "nameCyrillic": "ДЕЧАНИ",
+  "aliases": []
+ },
+ {
+  "id": "despotovac",
+  "nameLatin": "Despotovac",
+  "nameCyrillic": "ДЕСПОТОВАЦ",
+  "aliases": []
+ },
+ {
+  "id": "dimitrovgrad",
+  "nameLatin": "Dimitrovgrad",
+  "nameCyrillic": "ДИМИТРОВГРАД",
+  "aliases": []
+ },
+ {
+  "id": "djakovica",
+  "nameLatin": "Đakovica",
+  "nameCyrillic": "ЂАКОВИЦА",
+  "aliases": []
+ },
+ {
+  "id": "doljevac",
+  "nameLatin": "Doljevac",
+  "nameCyrillic": "ДОЉЕВАЦ",
+  "aliases": []
+ },
+ {
+  "id": "gadzin-han",
+  "nameLatin": "Gadžin Han",
+  "nameCyrillic": "ГАЏИН ХАН",
+  "aliases": []
+ },
+ {
+  "id": "glogovac",
+  "nameLatin": "Glogovac",
+  "nameCyrillic": "ГЛОГОВАЦ",
+  "aliases": []
+ },
+ {
+  "id": "gnjilane",
+  "nameLatin": "Gnjilane",
+  "nameCyrillic": "ГЊИЛАНЕ",
+  "aliases": []
+ },
+ {
+  "id": "golubac",
+  "nameLatin": "Golubac",
+  "nameCyrillic": "ГОЛУБАЦ",
+  "aliases": []
+ },
+ {
+  "id": "gora",
+  "nameLatin": "Gora",
+  "nameCyrillic": "ГОРА",
+  "aliases": []
+ },
+ {
+  "id": "gornji-milanovac",
+  "nameLatin": "Gornji Milanovac",
+  "nameCyrillic": "ГОРЊИ МИЛАНОВАЦ",
+  "aliases": []
+ },
+ {
+  "id": "indjija",
+  "nameLatin": "Inđija",
+  "nameCyrillic": "ИНЂИЈА",
+  "aliases": []
+ },
+ {
+  "id": "irig",
+  "nameLatin": "Irig",
+  "nameCyrillic": "ИРИГ",
+  "aliases": []
+ },
+ {
+  "id": "istok",
+  "nameLatin": "Istok",
+  "nameCyrillic": "ИСТОК",
+  "aliases": []
+ },
+ {
+  "id": "ivanjica",
+  "nameLatin": "Ivanjica",
+  "nameCyrillic": "ИВАЊИЦА",
+  "aliases": []
+ },
+ {
+  "id": "jagodina",
+  "nameLatin": "Jagodina",
+  "nameCyrillic": "ЈАГОДИНА",
+  "aliases": []
+ },
+ {
+  "id": "kacanik",
+  "nameLatin": "Kačanik",
+  "nameCyrillic": "КАЧАНИК",
+  "aliases": []
+ },
+ {
+  "id": "kanjiza",
+  "nameLatin": "Kanjiža",
+  "nameCyrillic": "КАЊИЖА",
+  "aliases": []
+ },
+ {
+  "id": "kikinda",
+  "nameLatin": "Kikinda",
+  "nameCyrillic": "КИКИНДА",
+  "aliases": []
+ },
+ {
+  "id": "kladovo",
+  "nameLatin": "Kladovo",
+  "nameCyrillic": "КЛАДОВО",
+  "aliases": []
+ },
+ {
+  "id": "klina",
+  "nameLatin": "Klina",
+  "nameCyrillic": "КЛИНА",
+  "aliases": []
+ },
+ {
+  "id": "knic",
+  "nameLatin": "Knić",
+  "nameCyrillic": "КНИЋ",
+  "aliases": []
+ },
+ {
+  "id": "knjazevac",
+  "nameLatin": "Knjaževac",
+  "nameCyrillic": "КЊАЖЕВАЦ",
+  "aliases": []
+ },
+ {
+  "id": "koceljeva",
+  "nameLatin": "Koceljeva",
+  "nameCyrillic": "КОЦЕЉЕВА",
+  "aliases": []
+ },
+ {
+  "id": "kosjeric",
+  "nameLatin": "Kosjerić",
+  "nameCyrillic": "КОСЈЕРИЋ",
+  "aliases": []
+ },
+ {
+  "id": "kosovo-polje",
+  "nameLatin": "Kosovo Polje",
+  "nameCyrillic": "КОСОВО ПОЉЕ",
+  "aliases": []
+ },
+ {
+  "id": "kosovska-kamenica",
+  "nameLatin": "Kosovska Kamenica",
+  "nameCyrillic": "КОСОВСКА КАМЕНИЦА",
+  "aliases": []
+ },
+ {
+  "id": "kosovska-mitrovica",
+  "nameLatin": "Kosovska Mitrovica",
+  "nameCyrillic": "КОСОВСКА МИТРОВИЦА",
+  "aliases": []
+ },
+ {
+  "id": "kovacica",
+  "nameLatin": "Kovačica",
+  "nameCyrillic": "КОВАЧИЦА",
+  "aliases": []
+ },
+ {
+  "id": "kovin",
+  "nameLatin": "Kovin",
+  "nameCyrillic": "КОВИН",
+  "aliases": []
+ },
+ {
+  "id": "kragujevac",
+  "nameLatin": "Kragujevac",
+  "nameCyrillic": "КРАГУЈЕВАЦ",
+  "aliases": []
+ },
+ {
+  "id": "kraljevo",
+  "nameLatin": "Kraljevo",
+  "nameCyrillic": "КРАЉЕВО",
+  "aliases": []
+ },
+ {
+  "id": "krupanj",
+  "nameLatin": "Krupanj",
+  "nameCyrillic": "КРУПАЊ",
+  "aliases": []
+ },
+ {
+  "id": "krusevac",
+  "nameLatin": "Kruševac",
+  "nameCyrillic": "КРУШЕВАЦ",
+  "aliases": []
+ },
+ {
+  "id": "kucevo",
+  "nameLatin": "Kučevo",
+  "nameCyrillic": "КУЧЕВО",
+  "aliases": []
+ },
+ {
+  "id": "kula",
+  "nameLatin": "Kula",
+  "nameCyrillic": "КУЛА",
+  "aliases": []
+ },
+ {
+  "id": "kursumlija",
+  "nameLatin": "Kuršumlija",
+  "nameCyrillic": "КУРШУМЛИЈА",
+  "aliases": []
+ },
+ {
+  "id": "lajkovac",
+  "nameLatin": "Lajkovac",
+  "nameCyrillic": "ЛАЈКОВАЦ",
+  "aliases": []
+ },
+ {
+  "id": "lapovo",
+  "nameLatin": "Lapovo",
+  "nameCyrillic": "ЛАПОВО",
+  "aliases": []
+ },
+ {
+  "id": "lebane",
+  "nameLatin": "Lebane",
+  "nameCyrillic": "ЛЕБАНЕ",
+  "aliases": []
+ },
+ {
+  "id": "leposavic",
+  "nameLatin": "Leposavić",
+  "nameCyrillic": "ЛЕПОСАВИЋ",
+  "aliases": []
+ },
+ {
+  "id": "leskovac",
+  "nameLatin": "Leskovac",
+  "nameCyrillic": "ЛЕСКОВАЦ",
+  "aliases": []
+ },
+ {
+  "id": "lipljan",
+  "nameLatin": "Lipljan",
+  "nameCyrillic": "ЛИПЉАН",
+  "aliases": []
+ },
+ {
+  "id": "ljig",
+  "nameLatin": "Ljig",
+  "nameCyrillic": "ЉИГ",
+  "aliases": []
+ },
+ {
+  "id": "ljubovija",
+  "nameLatin": "Ljubovija",
+  "nameCyrillic": "ЉУБОВИЈА",
+  "aliases": []
+ },
+ {
+  "id": "loznica",
+  "nameLatin": "Loznica",
+  "nameCyrillic": "ЛОЗНИЦА",
+  "aliases": []
+ },
+ {
+  "id": "lucani",
+  "nameLatin": "Lučani",
+  "nameCyrillic": "ЛУЧАНИ",
+  "aliases": []
+ },
+ {
+  "id": "majdanpek",
+  "nameLatin": "Majdanpek",
+  "nameCyrillic": "МАЈДАНПЕК",
+  "aliases": []
+ },
+ {
+  "id": "mali-idjos",
+  "nameLatin": "Mali Iđoš",
+  "nameCyrillic": "МАЛИ ИЂОШ",
+  "aliases": []
+ },
+ {
+  "id": "mali-zvornik",
+  "nameLatin": "Mali Zvornik",
+  "nameCyrillic": "МАЛИ ЗВОРНИК",
+  "aliases": []
+ },
+ {
+  "id": "malo-crnice",
+  "nameLatin": "Malo Crniće",
+  "nameCyrillic": "МАЛО ЦРНИЋЕ",
+  "aliases": []
+ },
+ {
+  "id": "medvedja",
+  "nameLatin": "Medveđa",
+  "nameCyrillic": "МЕДВЕЂА",
+  "aliases": []
+ },
+ {
+  "id": "merosina",
+  "nameLatin": "Merošina",
+  "nameCyrillic": "МЕРОШИНА",
+  "aliases": []
+ },
+ {
+  "id": "mionica",
+  "nameLatin": "Mionica",
+  "nameCyrillic": "МИОНИЦА",
+  "aliases": []
+ },
+ {
+  "id": "negotin",
+  "nameLatin": "Negotin",
+  "nameCyrillic": "НЕГОТИН",
+  "aliases": []
+ },
+ {
+  "id": "nis",
+  "nameLatin": "Niš",
+  "nameCyrillic": "НИШ",
+  "aliases": [
+   "Medijana",
+   "Niška Banja",
+   "Palilula",
+   "Pantelej",
+   "Crveni Krst"
+  ]
+ },
+ {
+  "id": "nova-crnja",
+  "nameLatin": "Nova Crnja",
+  "nameCyrillic": "НОВА ЦРЊА",
+  "aliases": []
+ },
+ {
+  "id": "nova-varos",
+  "nameLatin": "Nova Varoš",
+  "nameCyrillic": "НОВА ВАРОШ",
+  "aliases": []
+ },
+ {
+  "id": "novi-becej",
+  "nameLatin": "Novi Bečej",
+  "nameCyrillic": "НОВИ БЕЧЕЈ",
+  "aliases": []
+ },
+ {
+  "id": "novi-knezevac",
+  "nameLatin": "Novi Kneževac",
+  "nameCyrillic": "НОВИ КНЕЖЕВАЦ",
+  "aliases": []
+ },
+ {
+  "id": "novi-pazar",
+  "nameLatin": "Novi Pazar",
+  "nameCyrillic": "НОВИ ПАЗАР",
+  "aliases": []
+ },
+ {
+  "id": "novi-sad",
+  "nameLatin": "Novi Sad",
+  "nameCyrillic": "НОВИ САД",
+  "aliases": [
+   "Petrovaradin"
+  ]
+ },
+ {
+  "id": "novo-brdo",
+  "nameLatin": "Novo Brdo",
+  "nameCyrillic": "НОВО БРДО",
+  "aliases": []
+ },
+ {
+  "id": "obilic",
+  "nameLatin": "Obilić",
+  "nameCyrillic": "ОБИЛИЋ",
+  "aliases": []
+ },
+ {
+  "id": "odzaci",
+  "nameLatin": "Odžaci",
+  "nameCyrillic": "ОЏАЦИ",
+  "aliases": []
+ },
+ {
+  "id": "opovo",
+  "nameLatin": "Opovo",
+  "nameCyrillic": "ОПОВО",
+  "aliases": []
+ },
+ {
+  "id": "orahovac",
+  "nameLatin": "Orahovac",
+  "nameCyrillic": "ОРАХОВАЦ",
+  "aliases": []
+ },
+ {
+  "id": "osecina",
+  "nameLatin": "Osečina",
+  "nameCyrillic": "ОСЕЧИНА",
+  "aliases": []
+ },
+ {
+  "id": "pancevo",
+  "nameLatin": "Pančevo",
+  "nameCyrillic": "ПАНЧЕВО",
+  "aliases": []
+ },
+ {
+  "id": "paracin",
+  "nameLatin": "Paraćin",
+  "nameCyrillic": "ПАРАЋИН",
+  "aliases": []
+ },
+ {
+  "id": "pec",
+  "nameLatin": "Peć",
+  "nameCyrillic": "ПЕЋ",
+  "aliases": []
+ },
+ {
+  "id": "pecinci",
+  "nameLatin": "Pećinci",
+  "nameCyrillic": "ПЕЋИНЦИ",
+  "aliases": []
+ },
+ {
+  "id": "petrovac-na-mlavi",
+  "nameLatin": "Petrovac na Mlavi",
+  "nameCyrillic": "ПЕТРОВАЦ НА МЛАВИ",
+  "aliases": []
+ },
+ {
+  "id": "pirot",
+  "nameLatin": "Pirot",
+  "nameCyrillic": "ПИРОТ",
+  "aliases": []
+ },
+ {
+  "id": "plandiste",
+  "nameLatin": "Plandište",
+  "nameCyrillic": "ПЛАНДИШТЕ",
+  "aliases": []
+ },
+ {
+  "id": "podujevo",
+  "nameLatin": "Podujevo",
+  "nameCyrillic": "ПОДУЈЕВО",
+  "aliases": []
+ },
+ {
+  "id": "pozarevac",
+  "nameLatin": "Požarevac",
+  "nameCyrillic": "ПОЖАРЕВАЦ",
+  "aliases": [
+   "Kostolac"
+  ]
+ },
+ {
+  "id": "pozega",
+  "nameLatin": "Požega",
+  "nameCyrillic": "ПОЖЕГА",
+  "aliases": []
+ },
+ {
+  "id": "presevo",
+  "nameLatin": "Preševo",
+  "nameCyrillic": "ПРЕШЕВО",
+  "aliases": []
+ },
+ {
+  "id": "priboj",
+  "nameLatin": "Priboj",
+  "nameCyrillic": "ПРИБОЈ",
+  "aliases": []
+ },
+ {
+  "id": "prijepolje",
+  "nameLatin": "Prijepolje",
+  "nameCyrillic": "ПРИЈЕПОЉЕ",
+  "aliases": []
+ },
+ {
+  "id": "pristina",
+  "nameLatin": "Priština",
+  "nameCyrillic": "ПРИШТИНА",
+  "aliases": []
+ },
+ {
+  "id": "prizren",
+  "nameLatin": "Prizren",
+  "nameCyrillic": "ПРИЗРЕН",
+  "aliases": []
+ },
+ {
+  "id": "prokuplje",
+  "nameLatin": "Prokuplje",
+  "nameCyrillic": "ПРОКУПЉЕ",
+  "aliases": []
+ },
+ {
+  "id": "raca",
+  "nameLatin": "Rača",
+  "nameCyrillic": "РАЧА",
+  "aliases": []
+ },
+ {
+  "id": "raska",
+  "nameLatin": "Raška",
+  "nameCyrillic": "РАШКА",
+  "aliases": []
+ },
+ {
+  "id": "razanj",
+  "nameLatin": "Ražanj",
+  "nameCyrillic": "РАЖАЊ",
+  "aliases": []
+ },
+ {
+  "id": "rekovac",
+  "nameLatin": "Rekovac",
+  "nameCyrillic": "РЕКОВАЦ",
+  "aliases": []
+ },
+ {
+  "id": "ruma",
+  "nameLatin": "Ruma",
+  "nameCyrillic": "РУМА",
+  "aliases": []
+ },
+ {
+  "id": "sabac",
+  "nameLatin": "Šabac",
+  "nameCyrillic": "ШАБАЦ",
+  "aliases": []
+ },
+ {
+  "id": "secanj",
+  "nameLatin": "Sečanj",
+  "nameCyrillic": "СЕЧАЊ",
+  "aliases": []
+ },
+ {
+  "id": "senta",
+  "nameLatin": "Senta",
+  "nameCyrillic": "СЕНТА",
+  "aliases": []
+ },
+ {
+  "id": "sid",
+  "nameLatin": "Šid",
+  "nameCyrillic": "ШИД",
+  "aliases": []
+ },
+ {
+  "id": "sjenica",
+  "nameLatin": "Sjenica",
+  "nameCyrillic": "СЈЕНИЦА",
+  "aliases": []
+ },
+ {
+  "id": "smederevo",
+  "nameLatin": "Smederevo",
+  "nameCyrillic": "СМЕДЕРЕВО",
+  "aliases": []
+ },
+ {
+  "id": "smederevska-palanka",
+  "nameLatin": "Smederevska Palanka",
+  "nameCyrillic": "СМЕДЕРЕВСКА ПАЛАНКА",
+  "aliases": []
+ },
+ {
+  "id": "sokobanja",
+  "nameLatin": "Sokobanja",
+  "nameCyrillic": "СОКОБАЊА",
+  "aliases": []
+ },
+ {
+  "id": "sombor",
+  "nameLatin": "Sombor",
+  "nameCyrillic": "СОМБОР",
+  "aliases": []
+ },
+ {
+  "id": "srbica",
+  "nameLatin": "Srbica",
+  "nameCyrillic": "СРБИЦА",
+  "aliases": []
+ },
+ {
+  "id": "srbobran",
+  "nameLatin": "Srbobran",
+  "nameCyrillic": "СРБОБРАН",
+  "aliases": []
+ },
+ {
+  "id": "sremska-mitrovica",
+  "nameLatin": "Sremska Mitrovica",
+  "nameCyrillic": "СРЕМСКА МИТРОВИЦА",
+  "aliases": []
+ },
+ {
+  "id": "sremski-karlovci",
+  "nameLatin": "Sremski Karlovci",
+  "nameCyrillic": "СРЕМСКИ КАРЛОВЦИ",
+  "aliases": []
+ },
+ {
+  "id": "stara-pazova",
+  "nameLatin": "Stara Pazova",
+  "nameCyrillic": "СТАРА ПАЗОВА",
+  "aliases": []
+ },
+ {
+  "id": "stimlje",
+  "nameLatin": "Štimlje",
+  "nameCyrillic": "ШТИМЉЕ",
+  "aliases": []
+ },
+ {
+  "id": "strpce",
+  "nameLatin": "Štrpce",
+  "nameCyrillic": "ШТРПЦЕ",
+  "aliases": []
+ },
+ {
+  "id": "subotica",
+  "nameLatin": "Subotica",
+  "nameCyrillic": "СУБОТИЦА",
+  "aliases": []
+ },
+ {
+  "id": "surdulica",
+  "nameLatin": "Surdulica",
+  "nameCyrillic": "СУРДУЛИЦА",
+  "aliases": []
+ },
+ {
+  "id": "suva-reka",
+  "nameLatin": "Suva Reka",
+  "nameCyrillic": "СУВА РЕКА",
+  "aliases": []
+ },
+ {
+  "id": "svilajnac",
+  "nameLatin": "Svilajnac",
+  "nameCyrillic": "СВИЛАЈНАЦ",
+  "aliases": []
+ },
+ {
+  "id": "svrljig",
+  "nameLatin": "Svrljig",
+  "nameCyrillic": "СВРЉИГ",
+  "aliases": []
+ },
+ {
+  "id": "temerin",
+  "nameLatin": "Temerin",
+  "nameCyrillic": "ТЕМЕРИН",
+  "aliases": []
+ },
+ {
+  "id": "titel",
+  "nameLatin": "Titel",
+  "nameCyrillic": "ТИТЕЛ",
+  "aliases": []
+ },
+ {
+  "id": "topola",
+  "nameLatin": "Topola",
+  "nameCyrillic": "ТОПОЛА",
+  "aliases": []
+ },
+ {
+  "id": "trgoviste",
+  "nameLatin": "Trgovište",
+  "nameCyrillic": "ТРГОВИШТЕ",
+  "aliases": []
+ },
+ {
+  "id": "trstenik",
+  "nameLatin": "Trstenik",
+  "nameCyrillic": "ТРСТЕНИК",
+  "aliases": []
+ },
+ {
+  "id": "tutin",
+  "nameLatin": "Tutin",
+  "nameCyrillic": "ТУТИН",
+  "aliases": []
+ },
+ {
+  "id": "ub",
+  "nameLatin": "Ub",
+  "nameCyrillic": "УБ",
+  "aliases": []
+ },
+ {
+  "id": "urosevac",
+  "nameLatin": "Uroševac",
+  "nameCyrillic": "УРОШЕВАЦ",
+  "aliases": []
+ },
+ {
+  "id": "uzice",
+  "nameLatin": "Užice",
+  "nameCyrillic": "УЖИЦЕ",
+  "aliases": [
+   "Sevojno"
+  ]
+ },
+ {
+  "id": "valjevo",
+  "nameLatin": "Valjevo",
+  "nameCyrillic": "ВАЉЕВО",
+  "aliases": []
+ },
+ {
+  "id": "varvarin",
+  "nameLatin": "Varvarin",
+  "nameCyrillic": "ВАРВАРИН",
+  "aliases": []
+ },
+ {
+  "id": "velika-plana",
+  "nameLatin": "Velika Plana",
+  "nameCyrillic": "ВЕЛИКА ПЛАНА",
+  "aliases": []
+ },
+ {
+  "id": "veliko-gradiste",
+  "nameLatin": "Veliko Gradište",
+  "nameCyrillic": "ВЕЛИКО ГРАДИШТЕ",
+  "aliases": []
+ },
+ {
+  "id": "vitina",
+  "nameLatin": "Vitina",
+  "nameCyrillic": "ВИТИНА",
+  "aliases": []
+ },
+ {
+  "id": "vladicin-han",
+  "nameLatin": "Vladičin Han",
+  "nameCyrillic": "ВЛАДИЧИН ХАН",
+  "aliases": []
+ },
+ {
+  "id": "vladimirci",
+  "nameLatin": "Vladimirci",
+  "nameCyrillic": "ВЛАДИМИРЦИ",
+  "aliases": []
+ },
+ {
+  "id": "vlasotince",
+  "nameLatin": "Vlasotince",
+  "nameCyrillic": "ВЛАСОТИНЦЕ",
+  "aliases": []
+ },
+ {
+  "id": "vranje",
+  "nameLatin": "Vranje",
+  "nameCyrillic": "ВРАЊЕ",
+  "aliases": [
+   "Vranjska Banja"
+  ]
+ },
+ {
+  "id": "vrbas",
+  "nameLatin": "Vrbas",
+  "nameCyrillic": "ВРБАС",
+  "aliases": []
+ },
+ {
+  "id": "vrnjacka-banja",
+  "nameLatin": "Vrnjačka Banja",
+  "nameCyrillic": "ВРЊАЧКА БАЊА",
+  "aliases": []
+ },
+ {
+  "id": "vrsac",
+  "nameLatin": "Vršac",
+  "nameCyrillic": "ВРШАЦ",
+  "aliases": []
+ },
+ {
+  "id": "vucitrn",
+  "nameLatin": "Vučitrn",
+  "nameCyrillic": "ВУЧИТРН",
+  "aliases": []
+ },
+ {
+  "id": "zabalj",
+  "nameLatin": "Žabalj",
+  "nameCyrillic": "ЖАБАЉ",
+  "aliases": []
+ },
+ {
+  "id": "zabari",
+  "nameLatin": "Žabari",
+  "nameCyrillic": "ЖАБАРИ",
+  "aliases": []
+ },
+ {
+  "id": "zagubica",
+  "nameLatin": "Žagubica",
+  "nameCyrillic": "ЖАГУБИЦА",
+  "aliases": []
+ },
+ {
+  "id": "zajecar",
+  "nameLatin": "Zaječar",
+  "nameCyrillic": "ЗАЈЕЧАР",
+  "aliases": []
+ },
+ {
+  "id": "zitiste",
+  "nameLatin": "Žitište",
+  "nameCyrillic": "ЖИТИШТЕ",
+  "aliases": []
+ },
+ {
+  "id": "zitoradja",
+  "nameLatin": "Žitorađa",
+  "nameCyrillic": "ЖИТОРАЂА",
+  "aliases": []
+ },
+ {
+  "id": "zrenjanin",
+  "nameLatin": "Zrenjanin",
+  "nameCyrillic": "ЗРЕЊАНИН",
+  "aliases": []
+ },
+ {
+  "id": "zubin-potok",
+  "nameLatin": "Zubin Potok",
+  "nameCyrillic": "ЗУБИН ПОТОК",
+  "aliases": []
+ },
+ {
+  "id": "zvecan",
+  "nameLatin": "Zvečan",
+  "nameCyrillic": "ЗВЕЧАН",
+  "aliases": []
+ }
+]

@@ -1,0 +1,14 @@
+build/
+eKarta.xcodeproj/
+Resources/*.dylib
+.DS_Store
+xcuserdata/
+
+# generiše xcodegen iz project.yml
+App/Info.plist
+App/eKarta.entitlements
+Token/Info.plist
+Token/eKartaToken.entitlements
+vendor/
+dist/
+.wrangler/
